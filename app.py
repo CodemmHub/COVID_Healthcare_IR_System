@@ -27,8 +27,14 @@ pages = {
         st.Page("app_pages/w4_interleaving.py", title="Online experiment: interleaving"),
         st.Page("app_pages/w4_fairness.py", title="Fairness: exposure by patient group"),
     ],
-    # Week 5 and Week 6 groups: add your section here, for example
-    # "Week 5: Retrieval Infrastructure Design": [st.Page("app_pages/w5_....py", title="...")],
+    "Week 5: Retrieval Infrastructure Design": [
+        # Michael's crawled-web search engine (crawling, indexing, personalisation)
+        st.Page("web_gui.py", title="Web search and related articles"),
+        # Week 4 measures applied to each user role
+        st.Page("app_pages/w5_role_evaluation.py", title="Personalisation check by role"),
+    ],
+    # Week 6 group: add your section here, for example
+    # "Week 6: Learning to Rank and Efficiency": [st.Page("app_pages/w6_....py", title="...")],
 }
 
 st.navigation(pages).run()

@@ -7,6 +7,7 @@ from web_storage import (
 )
 
 from web_retrieval import WebInformationRetrieval
+from web_duplicates import remove_near_duplicates
 from related_articles import RelatedArticles
 
 
@@ -33,6 +34,15 @@ class WebInformationRetrievalSystem:
             self.documents = crawl_website()
 
             save_documents(self.documents)
+
+        # Remove near-duplicate articles before indexing (Week 5 task)
+        self.documents, self.removed_duplicates = remove_near_duplicates(
+            self.documents
+        )
+
+        print(
+            f"Near-duplicates removed: {len(self.removed_duplicates)}"
+        )
 
         print(
             f"\nDocument collection ready: "

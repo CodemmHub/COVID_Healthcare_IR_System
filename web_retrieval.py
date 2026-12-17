@@ -82,6 +82,12 @@ class WebInformationRetrieval:
             self.tfidf_matrix
         ).flatten()
 
+        # Rescale text relevance to 0-1 for this query.
+        # Raw cosine scores are small (top score here is about 0.36),
+        # while peer review, citations and recency already run 0-1.
+        # Without this step the metadata outweighs the text match.
+        max_similarity = similarity_scores.max()
+
         # Calculate the maximum citation count
         citation_counts = [
             document.get("citation_count")
@@ -102,6 +108,12 @@ class WebInformationRetrieval:
 
             # Get the original TF-IDF relevance score
             relevance_score = float(similarity_scores[index])
+
+            # Text relevance on the same 0-1 scale as the other signals
+            normalised_relevance = (
+                relevance_score / max_similarity
+                if max_similarity > 0 else 0.0
+            )
 
             # Initialise ranking components
             peer_review_score = 0.0
@@ -144,7 +156,7 @@ class WebInformationRetrieval:
             if user_profile == "patient":
 
                 final_score = (
-                    0.50 * relevance_score
+                    0.50 * normalised_relevance
                     + 0.30 * peer_review_score
                     + 0.05 * citation_score
                     + 0.15 * recency_score
@@ -154,7 +166,7 @@ class WebInformationRetrieval:
             elif user_profile == "clinician":
 
                 final_score = (
-                    0.50 * relevance_score
+                    0.50 * normalised_relevance
                     + 0.20 * peer_review_score
                     + 0.10 * citation_score
                     + 0.20 * recency_score
@@ -164,7 +176,7 @@ class WebInformationRetrieval:
             elif user_profile == "researcher":
 
                 final_score = (
-                    0.50 * relevance_score
+                    0.50 * normalised_relevance
                     + 0.10 * peer_review_score
                     + 0.25 * citation_score
                     + 0.15 * recency_score

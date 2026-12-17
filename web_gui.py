@@ -104,20 +104,37 @@ st.caption(
 
 st.subheader("Search Articles")
 
-# Allow users to select one of the five original assignment queries.
-query_ids = list(QUERIES.keys())
-
-selected_query_id = st.selectbox(
-    "Select an assignment query:",
-    query_ids,
-    format_func=lambda query_id: (
-        f"{query_id}: {QUERIES[query_id]}"
-    )
+# Users can pick one of the five assignment queries (these have relevance
+# judgements, so results can be checked) or type their own search.
+query_mode = st.radio(
+    "Query type:",
+    ["Assignment query", "Your own search"],
+    horizontal=True
 )
 
-# Retrieve the complete selected query without displaying
-# the separate Selected query text area.
-selected_query = QUERIES[selected_query_id]
+if query_mode == "Assignment query":
+
+    query_ids = list(QUERIES.keys())
+
+    selected_query_id = st.selectbox(
+        "Select an assignment query:",
+        query_ids,
+        format_func=lambda query_id: (
+            f"{query_id}: {QUERIES[query_id]}"
+        )
+    )
+
+    selected_query = QUERIES[selected_query_id]
+
+else:
+
+    selected_query = st.text_input(
+        "Type your search:",
+        placeholder="e.g. remdesivir in pregnant patients"
+    )
+
+    # Free-text searches have no query ID
+    selected_query_id = "Own search"
 
 
 # Allow users to select a ranking profile and result limit.
@@ -229,7 +246,7 @@ if st.session_state.search_results:
     # Display ranked articles in a table.
     st.dataframe(
         pd.DataFrame(results_table),
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -374,7 +391,7 @@ if st.session_state.search_results:
                 # Display the related article recommendations.
                 st.dataframe(
                     pd.DataFrame(related_table),
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 

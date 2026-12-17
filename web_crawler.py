@@ -348,8 +348,10 @@ def crawl_website():
     # Add incoming link counts to the collected documents
     for document in documents:
 
+        # The link graph stores URLs, so look the article up by its URL
+        # (looking it up by article ID always returned 0)
         document["incoming_links"] = incoming_link_counts.get(
-            document["id"], 0
+            document["url"], 0
         )
 
     # Return the complete document collection

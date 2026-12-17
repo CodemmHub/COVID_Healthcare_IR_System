@@ -5,3 +5,5 @@ nltk
 python-docx
 rank-bm25
 matplotlib
+requests
+beautifulsoup4

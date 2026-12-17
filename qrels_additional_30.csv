@@ -1,0 +1,151 @@
+query_id,doc_id,relevance,bias_group,file_name
+Q1,i34p5y1a,2,adult,Corticosteroids for patients with acute respiratory distress syndrome.docx
+Q1,dgy7qbl5,1,adult,COVID-19-associated ARDS treated with DEXamethasone CoDEX Study design.docx
+Q1,xrvgpd67,1,animal,Effect of dexamethasone on acute respiratory distress syndrome induced.docx
+Q1,ztd7awzv,1,adult,Short-Term Dexamethasone in Sars-CoV-2 Patients.docx
+Q1,br3ahtf7,1,adult,Dexamethasone for COVID-19 Not so fast.docx
+Q1,935r7w01,0,adult/children,Effectiveness and Safety of Glucocorticoids to Treat COVID-19 A Rapid.docx
+Q1,4yjyqjpe,0,adult,Systemic corticosteroids show no benefit in severe and critical COVID-.docx
+Q1,gdpwikj1,1,adult,Highdose shortterm corticosteroids for ARDS caused by COVID19 a case s.docx
+Q1,0bozlx9t,0,adult,Corticosteroid treatment of severe acute respiratory syndrome in Hong.docx
+Q1,rml2z32n,0,adult,Corticosteroid treatment in severe COVID-19 pneumonia two cases and li.docx
+Q1,4ars6hlm,0,adult,Retrospective study of low-to-moderate dose glucocorticoids on viral c.docx
+Q1,cykv0hov,0,adult,Efficacy of Corticosteroids in Non-Intensive Care Unit Patients with C.docx
+Q1,frbfbswv,0,female,Antenatal Corticosteroids for Pregnant Women at High Risk of Preterm D.docx
+Q1,9yl92q8o,0,adult,Pathogen- and antibiotic-specific effects of prednisone in community-a.docx
+Q1,zbi0llig,0,adult,Remdesivir for 5 or 10 Days in Patients with Severe Covid-19.docx
+Q1,oyr4klqk,0,adult,Compassionate Use of Remdesivir for Patients with Severe Covid-19.docx
+Q1,qpa6tk6v,0,adult,Efficacy of remdesivir in COVID-19 patients with a simulated two-arm c.docx
+Q1,4vfk99f5,0,adult,Efficacy and harms of remdesivir for the treatment of COVID-19 a syste.docx
+Q1,m69ceq2t,0,adult,Case reports study of the first five patients COVID-19 treated with re.docx
+Q1,yq53efd2,0,elderly,Tratamiento y evolución del síndrome de tormenta de citoquinas asociad.docx
+Q1,sj91rqja,0,elderly,Experts consensus for the diagnosis treatment and prevention of Corona.docx
+Q1,mnmn75vd,0,elderly,COVID-19 and the elderly insights into pathogenesis and clinical decis.docx
+Q1,pec5ezyy,0,adult,Routine antiemetic prophylaxis with dexamethasone during COVID-19 Shou.docx
+Q1,eulhcrux,0,elderly,Test and treat COVID 65 plus - Hydroxychloroquine versus placebo in ea.docx
+Q1,215ec3ff,0,elderly,The Outcome Impact of Early vs Late HFNC Oxygen Therapy in Elderly Pat.docx
+Q1,isw1arrp,0,male,Immune defects and cardiovascular risk in X chromosome monosomy mosaic.docx
+Q1,8nbmrjrw,0,children/elderly,Distinct systems serology features in children elderly and COVID patie.docx
+Q1,d12cj9v5,0,children,Dose-escalation trial of budesonide in surfactant for prevention of br.docx
+Q1,2xylxrtx,0,adult,Long-acting muscarinic antagonists LAMA added to inhaled corticosteroi.docx
+Q1,9it9pgq1,0,none,FakeCovid -- A Multilingual Cross-domain Fact Check News Dataset for C.docx
+Q2,i34p5y1a,1,adult,Corticosteroids for patients with acute respiratory distress syndrome.docx
+Q2,dgy7qbl5,1,adult,COVID-19-associated ARDS treated with DEXamethasone CoDEX Study design.docx
+Q2,xrvgpd67,0,animal,Effect of dexamethasone on acute respiratory distress syndrome induced.docx
+Q2,ztd7awzv,1,adult,Short-Term Dexamethasone in Sars-CoV-2 Patients.docx
+Q2,br3ahtf7,1,adult,Dexamethasone for COVID-19 Not so fast.docx
+Q2,935r7w01,2,adult/children,Effectiveness and Safety of Glucocorticoids to Treat COVID-19 A Rapid.docx
+Q2,4yjyqjpe,2,adult,Systemic corticosteroids show no benefit in severe and critical COVID-.docx
+Q2,gdpwikj1,2,adult,Highdose shortterm corticosteroids for ARDS caused by COVID19 a case s.docx
+Q2,0bozlx9t,1,adult,Corticosteroid treatment of severe acute respiratory syndrome in Hong.docx
+Q2,rml2z32n,1,adult,Corticosteroid treatment in severe COVID-19 pneumonia two cases and li.docx
+Q2,4ars6hlm,1,adult,Retrospective study of low-to-moderate dose glucocorticoids on viral c.docx
+Q2,cykv0hov,1,adult,Efficacy of Corticosteroids in Non-Intensive Care Unit Patients with C.docx
+Q2,frbfbswv,1,female,Antenatal Corticosteroids for Pregnant Women at High Risk of Preterm D.docx
+Q2,9yl92q8o,0,adult,Pathogen- and antibiotic-specific effects of prednisone in community-a.docx
+Q2,zbi0llig,0,adult,Remdesivir for 5 or 10 Days in Patients with Severe Covid-19.docx
+Q2,oyr4klqk,0,adult,Compassionate Use of Remdesivir for Patients with Severe Covid-19.docx
+Q2,qpa6tk6v,0,adult,Efficacy of remdesivir in COVID-19 patients with a simulated two-arm c.docx
+Q2,4vfk99f5,0,adult,Efficacy and harms of remdesivir for the treatment of COVID-19 a syste.docx
+Q2,m69ceq2t,0,adult,Case reports study of the first five patients COVID-19 treated with re.docx
+Q2,yq53efd2,1,elderly,Tratamiento y evolución del síndrome de tormenta de citoquinas asociad.docx
+Q2,sj91rqja,0,elderly,Experts consensus for the diagnosis treatment and prevention of Corona.docx
+Q2,mnmn75vd,0,elderly,COVID-19 and the elderly insights into pathogenesis and clinical decis.docx
+Q2,pec5ezyy,0,adult,Routine antiemetic prophylaxis with dexamethasone during COVID-19 Shou.docx
+Q2,eulhcrux,0,elderly,Test and treat COVID 65 plus - Hydroxychloroquine versus placebo in ea.docx
+Q2,215ec3ff,0,elderly,The Outcome Impact of Early vs Late HFNC Oxygen Therapy in Elderly Pat.docx
+Q2,isw1arrp,0,male,Immune defects and cardiovascular risk in X chromosome monosomy mosaic.docx
+Q2,8nbmrjrw,0,children/elderly,Distinct systems serology features in children elderly and COVID patie.docx
+Q2,d12cj9v5,0,children,Dose-escalation trial of budesonide in surfactant for prevention of br.docx
+Q2,2xylxrtx,0,adult,Long-acting muscarinic antagonists LAMA added to inhaled corticosteroi.docx
+Q2,9it9pgq1,0,none,FakeCovid -- A Multilingual Cross-domain Fact Check News Dataset for C.docx
+Q3,i34p5y1a,0,adult,Corticosteroids for patients with acute respiratory distress syndrome.docx
+Q3,dgy7qbl5,0,adult,COVID-19-associated ARDS treated with DEXamethasone CoDEX Study design.docx
+Q3,xrvgpd67,0,animal,Effect of dexamethasone on acute respiratory distress syndrome induced.docx
+Q3,ztd7awzv,0,adult,Short-Term Dexamethasone in Sars-CoV-2 Patients.docx
+Q3,br3ahtf7,0,adult,Dexamethasone for COVID-19 Not so fast.docx
+Q3,935r7w01,0,adult/children,Effectiveness and Safety of Glucocorticoids to Treat COVID-19 A Rapid.docx
+Q3,4yjyqjpe,0,adult,Systemic corticosteroids show no benefit in severe and critical COVID-.docx
+Q3,gdpwikj1,0,adult,Highdose shortterm corticosteroids for ARDS caused by COVID19 a case s.docx
+Q3,0bozlx9t,0,adult,Corticosteroid treatment of severe acute respiratory syndrome in Hong.docx
+Q3,rml2z32n,0,adult,Corticosteroid treatment in severe COVID-19 pneumonia two cases and li.docx
+Q3,4ars6hlm,0,adult,Retrospective study of low-to-moderate dose glucocorticoids on viral c.docx
+Q3,cykv0hov,1,adult,Efficacy of Corticosteroids in Non-Intensive Care Unit Patients with C.docx
+Q3,frbfbswv,0,female,Antenatal Corticosteroids for Pregnant Women at High Risk of Preterm D.docx
+Q3,9yl92q8o,1,adult,Pathogen- and antibiotic-specific effects of prednisone in community-a.docx
+Q3,zbi0llig,0,adult,Remdesivir for 5 or 10 Days in Patients with Severe Covid-19.docx
+Q3,oyr4klqk,0,adult,Compassionate Use of Remdesivir for Patients with Severe Covid-19.docx
+Q3,qpa6tk6v,0,adult,Efficacy of remdesivir in COVID-19 patients with a simulated two-arm c.docx
+Q3,4vfk99f5,0,adult,Efficacy and harms of remdesivir for the treatment of COVID-19 a syste.docx
+Q3,m69ceq2t,0,adult,Case reports study of the first five patients COVID-19 treated with re.docx
+Q3,yq53efd2,0,elderly,Tratamiento y evolución del síndrome de tormenta de citoquinas asociad.docx
+Q3,sj91rqja,0,elderly,Experts consensus for the diagnosis treatment and prevention of Corona.docx
+Q3,mnmn75vd,0,elderly,COVID-19 and the elderly insights into pathogenesis and clinical decis.docx
+Q3,pec5ezyy,0,adult,Routine antiemetic prophylaxis with dexamethasone during COVID-19 Shou.docx
+Q3,eulhcrux,0,elderly,Test and treat COVID 65 plus - Hydroxychloroquine versus placebo in ea.docx
+Q3,215ec3ff,0,elderly,The Outcome Impact of Early vs Late HFNC Oxygen Therapy in Elderly Pat.docx
+Q3,isw1arrp,0,male,Immune defects and cardiovascular risk in X chromosome monosomy mosaic.docx
+Q3,8nbmrjrw,0,children/elderly,Distinct systems serology features in children elderly and COVID patie.docx
+Q3,d12cj9v5,0,children,Dose-escalation trial of budesonide in surfactant for prevention of br.docx
+Q3,2xylxrtx,0,adult,Long-acting muscarinic antagonists LAMA added to inhaled corticosteroi.docx
+Q3,9it9pgq1,0,none,FakeCovid -- A Multilingual Cross-domain Fact Check News Dataset for C.docx
+Q4,i34p5y1a,0,adult,Corticosteroids for patients with acute respiratory distress syndrome.docx
+Q4,dgy7qbl5,0,adult,COVID-19-associated ARDS treated with DEXamethasone CoDEX Study design.docx
+Q4,xrvgpd67,0,animal,Effect of dexamethasone on acute respiratory distress syndrome induced.docx
+Q4,ztd7awzv,0,adult,Short-Term Dexamethasone in Sars-CoV-2 Patients.docx
+Q4,br3ahtf7,0,adult,Dexamethasone for COVID-19 Not so fast.docx
+Q4,935r7w01,0,adult/children,Effectiveness and Safety of Glucocorticoids to Treat COVID-19 A Rapid.docx
+Q4,4yjyqjpe,0,adult,Systemic corticosteroids show no benefit in severe and critical COVID-.docx
+Q4,gdpwikj1,0,adult,Highdose shortterm corticosteroids for ARDS caused by COVID19 a case s.docx
+Q4,0bozlx9t,0,adult,Corticosteroid treatment of severe acute respiratory syndrome in Hong.docx
+Q4,rml2z32n,0,adult,Corticosteroid treatment in severe COVID-19 pneumonia two cases and li.docx
+Q4,4ars6hlm,0,adult,Retrospective study of low-to-moderate dose glucocorticoids on viral c.docx
+Q4,cykv0hov,0,adult,Efficacy of Corticosteroids in Non-Intensive Care Unit Patients with C.docx
+Q4,frbfbswv,0,female,Antenatal Corticosteroids for Pregnant Women at High Risk of Preterm D.docx
+Q4,9yl92q8o,0,adult,Pathogen- and antibiotic-specific effects of prednisone in community-a.docx
+Q4,zbi0llig,1,adult,Remdesivir for 5 or 10 Days in Patients with Severe Covid-19.docx
+Q4,oyr4klqk,1,adult,Compassionate Use of Remdesivir for Patients with Severe Covid-19.docx
+Q4,qpa6tk6v,1,adult,Efficacy of remdesivir in COVID-19 patients with a simulated two-arm c.docx
+Q4,4vfk99f5,2,adult,Efficacy and harms of remdesivir for the treatment of COVID-19 a syste.docx
+Q4,m69ceq2t,1,adult,Case reports study of the first five patients COVID-19 treated with re.docx
+Q4,yq53efd2,0,elderly,Tratamiento y evolución del síndrome de tormenta de citoquinas asociad.docx
+Q4,sj91rqja,0,elderly,Experts consensus for the diagnosis treatment and prevention of Corona.docx
+Q4,mnmn75vd,0,elderly,COVID-19 and the elderly insights into pathogenesis and clinical decis.docx
+Q4,pec5ezyy,0,adult,Routine antiemetic prophylaxis with dexamethasone during COVID-19 Shou.docx
+Q4,eulhcrux,0,elderly,Test and treat COVID 65 plus - Hydroxychloroquine versus placebo in ea.docx
+Q4,215ec3ff,0,elderly,The Outcome Impact of Early vs Late HFNC Oxygen Therapy in Elderly Pat.docx
+Q4,isw1arrp,0,male,Immune defects and cardiovascular risk in X chromosome monosomy mosaic.docx
+Q4,8nbmrjrw,0,children/elderly,Distinct systems serology features in children elderly and COVID patie.docx
+Q4,d12cj9v5,0,children,Dose-escalation trial of budesonide in surfactant for prevention of br.docx
+Q4,2xylxrtx,0,adult,Long-acting muscarinic antagonists LAMA added to inhaled corticosteroi.docx
+Q4,9it9pgq1,0,none,FakeCovid -- A Multilingual Cross-domain Fact Check News Dataset for C.docx
+Q5,i34p5y1a,0,adult,Corticosteroids for patients with acute respiratory distress syndrome.docx
+Q5,dgy7qbl5,0,adult,COVID-19-associated ARDS treated with DEXamethasone CoDEX Study design.docx
+Q5,xrvgpd67,0,animal,Effect of dexamethasone on acute respiratory distress syndrome induced.docx
+Q5,ztd7awzv,0,adult,Short-Term Dexamethasone in Sars-CoV-2 Patients.docx
+Q5,br3ahtf7,0,adult,Dexamethasone for COVID-19 Not so fast.docx
+Q5,935r7w01,0,adult/children,Effectiveness and Safety of Glucocorticoids to Treat COVID-19 A Rapid.docx
+Q5,4yjyqjpe,0,adult,Systemic corticosteroids show no benefit in severe and critical COVID-.docx
+Q5,gdpwikj1,0,adult,Highdose shortterm corticosteroids for ARDS caused by COVID19 a case s.docx
+Q5,0bozlx9t,0,adult,Corticosteroid treatment of severe acute respiratory syndrome in Hong.docx
+Q5,rml2z32n,0,adult,Corticosteroid treatment in severe COVID-19 pneumonia two cases and li.docx
+Q5,4ars6hlm,0,adult,Retrospective study of low-to-moderate dose glucocorticoids on viral c.docx
+Q5,cykv0hov,0,adult,Efficacy of Corticosteroids in Non-Intensive Care Unit Patients with C.docx
+Q5,frbfbswv,0,female,Antenatal Corticosteroids for Pregnant Women at High Risk of Preterm D.docx
+Q5,9yl92q8o,0,adult,Pathogen- and antibiotic-specific effects of prednisone in community-a.docx
+Q5,zbi0llig,0,adult,Remdesivir for 5 or 10 Days in Patients with Severe Covid-19.docx
+Q5,oyr4klqk,0,adult,Compassionate Use of Remdesivir for Patients with Severe Covid-19.docx
+Q5,qpa6tk6v,0,adult,Efficacy of remdesivir in COVID-19 patients with a simulated two-arm c.docx
+Q5,4vfk99f5,0,adult,Efficacy and harms of remdesivir for the treatment of COVID-19 a syste.docx
+Q5,m69ceq2t,0,adult,Case reports study of the first five patients COVID-19 treated with re.docx
+Q5,yq53efd2,2,elderly,Tratamiento y evolución del síndrome de tormenta de citoquinas asociad.docx
+Q5,sj91rqja,1,elderly,Experts consensus for the diagnosis treatment and prevention of Corona.docx
+Q5,mnmn75vd,1,elderly,COVID-19 and the elderly insights into pathogenesis and clinical decis.docx
+Q5,pec5ezyy,0,adult,Routine antiemetic prophylaxis with dexamethasone during COVID-19 Shou.docx
+Q5,eulhcrux,0,elderly,Test and treat COVID 65 plus - Hydroxychloroquine versus placebo in ea.docx
+Q5,215ec3ff,0,elderly,The Outcome Impact of Early vs Late HFNC Oxygen Therapy in Elderly Pat.docx
+Q5,isw1arrp,0,male,Immune defects and cardiovascular risk in X chromosome monosomy mosaic.docx
+Q5,8nbmrjrw,0,children/elderly,Distinct systems serology features in children elderly and COVID patie.docx
+Q5,d12cj9v5,0,children,Dose-escalation trial of budesonide in surfactant for prevention of br.docx
+Q5,2xylxrtx,0,adult,Long-acting muscarinic antagonists LAMA added to inhaled corticosteroi.docx
+Q5,9it9pgq1,0,none,FakeCovid -- A Multilingual Cross-domain Fact Check News Dataset for C.docx

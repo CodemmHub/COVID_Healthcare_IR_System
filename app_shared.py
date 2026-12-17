@@ -30,3 +30,10 @@ def header(title):
     st.subheader(title)
     st.caption("Ranker A = TF-IDF + cosine similarity. Ranker B = BM25. "
                "Both use the same 24 documents and preprocessing.")
+
+
+@st.cache_resource
+def get_web_system():
+    """Week 5: Michael's crawled 54-article web search system, built once."""
+    from web_system import WebInformationRetrievalSystem
+    return WebInformationRetrievalSystem()
