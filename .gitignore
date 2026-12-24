@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .streamlit/secrets.toml
 web_data/
+# Large local training dataset
+training_data/

@@ -5,7 +5,6 @@ from web_storage import (
     load_documents,
     save_documents
 )
-
 from web_retrieval import WebInformationRetrieval
 from web_duplicates import remove_near_duplicates
 from related_articles import RelatedArticles

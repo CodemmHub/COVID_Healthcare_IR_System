@@ -1,3 +1,4 @@
+
 import re
 import nltk
 
@@ -16,11 +17,9 @@ nltk_resources = {
 for resource_path, resource_name in nltk_resources.items():
 
     try:
-        # Check whether the resource already exists
         nltk.data.find(resource_path)
 
     except LookupError:
-        # Download the resource if it is missing
         nltk.download(resource_name, quiet=True)
 
 
@@ -29,14 +28,33 @@ def preprocess_web_text(text):
     # Step 1: Convert text to lowercase
     text = text.lower()
 
-    # Step 2: Remove punctuation but preserve numbers
-    text = re.sub(r'[^a-z0-9\s]', '', text)
+    # Step 2: Replace hyphens with spaces
+    text = re.sub(
+        r"[\-\u2010\u2011\u2012\u2013\u2014]",
+        " ",
+        text
+    )
 
-    # Step 3: Tokenize the text
+    # Step 3: Remove punctuation but preserve numbers
+    text = re.sub(r"[^a-z0-9\s]", "", text)
+
+    # Step 4: Tokenize the text
     tokens = word_tokenize(text)
 
-    # Step 4: Remove English stop words
-    stop_words = set(stopwords.words('english'))
+    # Step 5: Remove English stop words
+    stop_words = set(stopwords.words("english"))
+
+    # Preserve negation words because they can change
+    # the meaning of healthcare queries.
+    negation_words = {
+        "no",
+        "not",
+        "nor",
+        "never",
+        "without"
+    }
+
+    stop_words = stop_words - negation_words
 
     tokens = [
         word for word in tokens
