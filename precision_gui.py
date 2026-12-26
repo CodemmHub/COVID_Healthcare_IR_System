@@ -1,13 +1,14 @@
 
 import streamlit as st
+
+from app_shared import page_header
 import pandas as pd
 
 from retrieval_precision import InformationRetrieval
 from precision import calculate_precision
 
 
-# Streamlit page configuration
-st.set_page_config(page_title="Precision Evaluation", layout="wide")
+# Page settings now come from app.py (one shared app).
 
 
 # Initialise the information retrieval system
@@ -36,8 +37,7 @@ queries = {
 
 
 # Page title
-st.title("COVID-19 Healthcare Information Retrieval")
-st.subheader("Precision@5 Evaluation")
+page_header("w4_precision", "Precision@5 Evaluation")
 
 
 # Query selection

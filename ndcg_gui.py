@@ -1,4 +1,6 @@
 import streamlit as st
+
+from app_shared import page_header
 import pandas as pd
 
 from pathlib import Path
@@ -6,8 +8,7 @@ from retrieval_ndcg import InformationRetrieval
 from ndcg import calculate_ndcg
 
 
-# Streamlit page configuration
-st.set_page_config(page_title="nDCG Evaluation", layout="wide")
+# Page settings now come from app.py (one shared app).
 
 
 # Initialise the information retrieval system
@@ -40,8 +41,7 @@ queries = {
 
 
 # Page title
-st.title("COVID-19 Healthcare Information Retrieval")
-st.subheader("nDCG@5 Evaluation")
+page_header("w4_ndcg", "nDCG@5 Evaluation")
 
 
 # Query selection

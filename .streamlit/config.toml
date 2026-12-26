@@ -1,0 +1,13 @@
+# Theme for the shared app: calm clinical colours and IBM Plex type.
+[theme]
+base = "light"
+primaryColor = "#1B6F74"
+backgroundColor = "#F6F8F8"
+secondaryBackgroundColor = "#EAF3F2"
+textColor = "#2E3D49"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+headingFont = "'IBM Plex Sans Condensed':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap"
+chartCategoricalColors = ["#1B6F74", "#8CC3BC", "#2D5C7A", "#B5CCD6", "#3F7F8C"]
+
+[client]
+toolbarMode = "minimal"

@@ -1,11 +1,10 @@
 """
-COVID-19 Healthcare IR System: shared group app.
+COVID-19 Healthcare IR System: the one shared group app.
 
-This file is only the menu. Each week's group adds its pages to the
-sidebar below, so the team has ONE link for the report and the video.
-
-Michael's original apps (precision_gui.py, ndcg_gui.py, comparison_gui.py)
-are used here as they are, without changes, and still work on their own.
+This file is only the menu. Every page lives in its own file, grouped by the
+week (and report chapter) it belongs to, so the report and the video can
+point to one link. Page text (who built it, why it is here) is in
+app_content.py; shared loading code is in app_shared.py.
 
 Run locally:  streamlit run app.py
 """
@@ -13,28 +12,41 @@ Run locally:  streamlit run app.py
 import streamlit as st
 
 
-st.set_page_config(page_title="COVID-19 Healthcare IR System", layout="wide")
+st.set_page_config(
+    page_title="COVID-19 Health Article Search",
+    page_icon=":material/medical_services:",
+    layout="wide",
+    initial_sidebar_state="auto",   # collapses into a menu button on phones
+)
+
+# Fonts, colours and card styles for every page (see app_style.py)
+from app_style import inject
+inject()
 
 
 pages = {
-    "Week 4: Evaluating Performance and Fairness": [
-        # Michael's apps (unchanged)
+    "Start here": [
+        st.Page("app_pages/home.py", title="Home", icon=":material/home:", default=True),
+        st.Page("app_pages/about.py", title="About and team", icon=":material/groups:"),
+    ],
+    "Week 4: Evaluation and fairness": [
         st.Page("precision_gui.py", title="Precision@5"),
         st.Page("ndcg_gui.py", title="nDCG@5"),
         st.Page("comparison_gui.py", title="Precision vs nDCG"),
-        # Week 4 additions
         st.Page("app_pages/w4_ranker_comparison.py", title="Ranker comparison: TF-IDF vs BM25"),
         st.Page("app_pages/w4_interleaving.py", title="Online experiment: interleaving"),
         st.Page("app_pages/w4_fairness.py", title="Fairness: exposure by patient group"),
     ],
-    "Week 5: Retrieval Infrastructure Design": [
-        # Michael's crawled-web search engine (crawling, indexing, personalisation)
+    "Week 5: Crawl and personalise": [
         st.Page("web_gui.py", title="Web search and related articles"),
-        # Week 4 measures applied to each user role
         st.Page("app_pages/w5_role_evaluation.py", title="Personalisation check by role"),
     ],
-    # Week 6 group: add your section here, for example
-    # "Week 6: Learning to Rank and Efficiency": [st.Page("app_pages/w6_....py", title="...")],
+    "Week 6: Learn to rank, speed": [
+        st.Page("pairwise_gui.py", title="Learned ranking vs TF-IDF"),
+        st.Page("app_pages/w6_ltr_evaluation.py", title="Learned ranking: results"),
+        st.Page("app_pages/w6_query_rewriting.py", title="Query rewriting check"),
+        st.Page("app_pages/w6_cache.py", title="Cache speed check"),
+    ],
 }
 
 st.navigation(pages).run()

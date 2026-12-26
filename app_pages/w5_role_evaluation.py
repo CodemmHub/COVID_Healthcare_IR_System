@@ -2,12 +2,11 @@
 
 import streamlit as st
 
-from app_shared import get_web_system
+from app_shared import get_web_system, page_header
 from week5_evaluation import evaluate, summary
 
 
-st.title("COVID-19 Healthcare Information Retrieval")
-st.subheader("Personalisation check: Week 4 measures for each user role")
+page_header("w5_roles", "Personalisation check by role")
 st.caption("54 crawled articles. 'Text only' is plain TF-IDF with no personalisation. "
            "Patient, Clinician and Researcher add peer review, citations and recency "
            "with different weights.")

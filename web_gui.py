@@ -1,17 +1,14 @@
 
 import streamlit as st
+
+from app_shared import get_web_system, page_header
 import pandas as pd
 
 # Import the integrated web retrieval system.
 from web_system import WebInformationRetrievalSystem
 
 
-# Configure the Streamlit application.
-st.set_page_config(
-    page_title="COVID-19 Healthcare Information Retrieval",
-    page_icon=None,
-    layout="wide"
-)
+# Page settings now come from app.py (one shared app).
 
 
 # Store the exact five assignment queries.
@@ -50,9 +47,9 @@ PROFILE_MAPPING = {
 
 
 # Load the retrieval system once and reuse it during reruns.
-@st.cache_resource
+# Shared with the other pages so the 54 articles are crawled and indexed once.
 def load_retrieval_system():
-    return WebInformationRetrievalSystem()
+    return get_web_system()
 
 
 # Initialise the search and recommendation engines.
@@ -87,7 +84,7 @@ documents_by_id = {
 
 
 
-st.title("COVID-19 Healthcare Information Retrieval")
+page_header("w5_search", "Web search and related articles")
 
 st.write(
     "Search healthcare articles and explore related research "

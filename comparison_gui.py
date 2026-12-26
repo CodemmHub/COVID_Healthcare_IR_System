@@ -1,5 +1,7 @@
 
 import streamlit as st
+
+from app_shared import page_header
 import pandas as pd
 from pathlib import Path
 
@@ -8,11 +10,7 @@ from precision import calculate_precision
 from ndcg import calculate_ndcg
 
 
-# Streamlit page configuration
-st.set_page_config(
-    page_title="IR Performance Comparison",
-    layout="wide"
-)
+# Page settings now come from app.py (one shared app).
 
 
 # Initialise the existing retrieval system
@@ -45,8 +43,7 @@ queries = {
 
 
 # Page title
-st.title("COVID-19 Healthcare Information Retrieval")
-st.subheader("Precision@5 vs nDCG@5 Comparison")
+page_header("w4_comparison", "Precision@5 vs nDCG@5 Comparison")
 
 st.write(
     "Compare the retrieval system's performance using "

@@ -20,6 +20,10 @@ MEDICAL_SYNONYMS = {
     "kidney failure": ["renal failure"],
     "blood thinning": ["anticoagulation"],
     "lung inflammation": ["pneumonia"],
+    # Added for the Week 4 fairness issue: many relevant articles describe
+    # elderly patients as "older adults" or "aged", so a query that only says
+    # "elderly" misses them (Q5 elderly exposure ratio 0.68 without this).
+    "elderly": ["older adults", "aged"],
 }
 
 

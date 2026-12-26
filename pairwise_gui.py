@@ -1,5 +1,7 @@
 
 import streamlit as st
+
+from app_shared import get_pairwise_bundle, get_web_system, page_header
 import joblib
 import numpy as np
 import pandas as pd
@@ -15,30 +17,20 @@ PROJECT_ROOT = Path(__file__).parent
 MODEL_FILE = PROJECT_ROOT / "models" / "pairwise_ranker.joblib"
 
 
-st.set_page_config(
-    page_title="Pairwise LTR - COVID-19 Healthcare IR",
-    page_icon="🧬",
-    layout="wide"
-)
+# Page settings now come from app.py (one shared app).
 
 
-@st.cache_resource
+# Shared with the other pages: the web system and model are loaded once.
 def load_system():
-
-    system = WebInformationRetrievalSystem()
-
-    bundle = joblib.load(MODEL_FILE)
-
-    model = bundle["model"]
-    vectorizer = bundle["vectorizer"]
-
+    system = get_web_system()
+    model, vectorizer = get_pairwise_bundle()
     return system, model, vectorizer
 
 
 system, pairwise_model, pairwise_vectorizer = load_system()
 
 
-st.title("COVID-19 Healthcare Information Retrieval")
+page_header("w6_ltr_app", "Learned ranking vs TF-IDF")
 
 st.write(
     "Compare profile-weighted TF-IDF retrieval with "
