@@ -30,7 +30,7 @@ pages = {
         st.Page("app_pages/about.py", title="About and team", icon=":material/groups:"),
     ],
     "Week 4: Evaluation and fairness": [
-        st.Page("app_pages/week_4.py", title="Week 4 home", icon=":material/space_dashboard:"),
+        st.Page("app_pages/week_4.py", title="Week 4: Evaluation and fairness"),
         st.Page("precision_gui.py", title="Precision@5"),
         st.Page("ndcg_gui.py", title="nDCG@5"),
         st.Page("comparison_gui.py", title="Precision vs nDCG"),
@@ -39,12 +39,12 @@ pages = {
         st.Page("app_pages/w4_fairness.py", title="Fairness: exposure by patient group"),
     ],
     "Week 5: Crawl and personalise": [
-        st.Page("app_pages/week_5.py", title="Week 5 home", icon=":material/space_dashboard:"),
+        st.Page("app_pages/week_5.py", title="Week 5: Crawl and personalise"),
         st.Page("web_gui.py", title="Web search and related articles"),
         st.Page("app_pages/w5_role_evaluation.py", title="Personalisation check by role"),
     ],
     "Week 6: Learn to rank, speed": [
-        st.Page("app_pages/week_6.py", title="Week 6 home", icon=":material/space_dashboard:"),
+        st.Page("app_pages/week_6.py", title="Week 6: Learn to rank and speed"),
         st.Page("pairwise_gui.py", title="Learned ranking vs TF-IDF"),
         st.Page("app_pages/w6_ltr_evaluation.py", title="Learned ranking: results"),
         st.Page("app_pages/w6_query_rewriting.py", title="Query rewriting check"),

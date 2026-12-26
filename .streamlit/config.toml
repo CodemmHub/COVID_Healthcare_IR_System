@@ -1,13 +1,17 @@
-# Theme for the shared app: calm clinical colours and IBM Plex type.
+# Theme: navy, gold and alabaster ("private institute"), IBM Plex type.
+# Custom parts (hero, cards, sidebar) are styled in app_style.py.
 [theme]
 base = "light"
-primaryColor = "#1B6F74"
-backgroundColor = "#F6F8F8"
-secondaryBackgroundColor = "#EAF3F2"
-textColor = "#2E3D49"
+primaryColor = "#9A7B4F"
+backgroundColor = "#F7F5F0"
+secondaryBackgroundColor = "#EFECE6"
+textColor = "#14171A"
 font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
 headingFont = "'IBM Plex Sans Condensed':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap"
-chartCategoricalColors = ["#1B6F74", "#8CC3BC", "#2D5C7A", "#B5CCD6", "#3F7F8C"]
+borderColor = "#E4E0D8"
+dataframeHeaderBackgroundColor = "#EFECE6"
+# Navy, gold, dark sage, light sage, light gold: pairs stay easy to tell apart
+chartCategoricalColors = ["#101D2C", "#9A7B4F", "#3B5249", "#8A9E92", "#C9A97A"]
 
 [client]
 toolbarMode = "minimal"

@@ -23,9 +23,9 @@ TITLE = "Designing and Evaluating a Real-World Information Retrieval System"
 # and the report's contribution log already records who did what.
 # ---------------------------------------------------------------------------
 TEAM = [
-    "Liz Skomorokhova",
-    "Michael Ramsden",
+    "Elizaveta Skomorokhova",
     "Manoj Mathangadeera",
+    "Michael Ramsden",
     "Nabin Dahal",
     "Yusuf Babatunde Muftaudeen",
     "J Cima Davis",
@@ -112,7 +112,7 @@ WEEKS = {
     4: {
         "title": "Evaluation and fairness",
         "chapter": "Chapter 2",
-        "accent": "#1B6F74",
+        "accent": "#9A7B4F",
         "url": "week_4",
         "summary": "How we measure a good ranking, compare two rankers with an online "
                    "experiment, and check whether elderly patients get fair exposure.",
@@ -133,7 +133,7 @@ WEEKS = {
     5: {
         "title": "Crawl and personalise",
         "chapter": "Chapter 3",
-        "accent": "#2D5C7A",
+        "accent": "#9A7B4F",
         "url": "week_5",
         "summary": "The crawler collects 54 linked article pages, indexes them, removes "
                    "duplicates, and ranks them for patients, clinicians or researchers.",
@@ -150,7 +150,7 @@ WEEKS = {
     6: {
         "title": "Learn to rank and speed",
         "chapter": "Chapter 4",
-        "accent": "#3F7F8C",
+        "accent": "#9A7B4F",
         "url": "week_6",
         "summary": "A model learns ranking from expert judgements, a cache makes repeat "
                    "searches instant, and medical synonyms close the elderly fairness gap.",

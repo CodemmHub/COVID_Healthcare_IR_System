@@ -25,6 +25,7 @@ hero(
     "articles from our own test website, ranks them for patients, clinicians and "
     "researchers, learns to rank from expert judgements, and checks its own quality, "
     "fairness and speed. Start with any week below.",
+    tag="TREC-COVID corpus",
 )
 
 left, right, _ = st.columns([1.2, 1.4, 1.4], vertical_alignment="center")
