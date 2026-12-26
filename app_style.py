@@ -156,6 +156,24 @@ h2, h3 { font-weight: 600 !important; }
 [data-testid="stColumn"]:has(.week) [data-testid="stElementContainer"],
 [data-testid="stColumn"]:has(.week) [data-testid="stHtml"] { height: 100%; }
 
+/* Page cards on each week's home page */
+.pgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: .4rem; }
+.pcard {
+  background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  border-radius: 12px; padding: 1.2rem 1.3rem; display: flex; flex-direction: column;
+  box-shadow: 0 1px 2px rgba(15, 42, 58, .04);
+}
+.pcard h3 { font-size: 1.25rem !important; margin: 0 0 .45rem !important; padding: 0 !important; }
+.pcard p { margin: 0 0 .5rem; line-height: 1.5; font-size: .95rem; }
+.pcard p.why { color: #5D6E7A; font-size: .9rem; margin-bottom: 1rem; }
+.pcard a.go {
+  margin-top: auto; align-self: flex-start; color: var(--accent) !important; border: 1.5px solid var(--accent);
+  font-weight: 600; padding: .5rem 1rem; border-radius: 9px; text-decoration: none; transition: background .15s, color .15s;
+}
+.pcard a.go:hover, .pcard a.go:focus-visible { background: var(--accent); color: #fff !important; }
+@media (max-width: 720px) { .pgrid { grid-template-columns: 1fr; } }
+.weekintro { max-width: 70ch; font-size: 1.05rem; line-height: 1.6; margin: .2rem 0 1.2rem; }
+
 /* Widgets */
 [data-testid="stExpander"] details { border-color: var(--line); border-radius: 10px; background: #fff; }
 [data-testid="stMetric"] { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: .8rem 1rem; }
@@ -235,17 +253,44 @@ def finding(sentence, before, after, scale, note="", mark=None, fmt="{:.2f}"):
         {f'<small>{html.escape(note)}</small>' if note else ''}</div>""")
 
 
-def week_card(week, title, summary, pages, accent):
-    """One week on the Home page: what it covers and links to every page inside it.
-
-    pages: list of (label, url_path). The first page is the main button.
-    """
-    main_label, main_path = pages[0]
-    others = "".join(f'<li><a href="./{p}" target="_self">{html.escape(l)}</a></li>' for l, p in pages)
+def week_card(week, title, summary, url_path, accent):
+    """One week on the Home page: what it covers and a button to that week's home page."""
     st.html(f"""<section class="week" style="--accent:{accent}">
         <div class="wk">{html.escape(week)}</div>
         <h2>{html.escape(title)}</h2>
         <p>{html.escape(summary)}</p>
-        <ul>{others}</ul>
-        <a class="go" href="./{main_path}" target="_self">Open {html.escape(title.lower())}</a>
+        <a class="go" href="./{url_path}" target="_self">Open {html.escape(week)}</a>
         </section>""")
+
+
+def page_cards(pages, accent):
+    """Cards on a week's home page: each page with a short intro and a button.
+
+    pages: list of (title, what it shows, why it is here, url_path).
+    """
+    cards = "".join(
+        f"""<article class="pcard" style="--accent:{accent}">
+            <h3>{html.escape(title)}</h3>
+            <p>{html.escape(what)}</p>
+            <p class="why">{html.escape(why)}</p>
+            <a class="go" href="./{path}" target="_self">Open {html.escape(title.split(":")[0])}</a>
+            </article>"""
+        for title, what, why, path in pages)
+    st.html(f'<div class="pgrid">{cards}</div>')
+
+
+def render_week(week):
+    """A week's home page: short intro, then a card for each page in that week.
+
+    The text comes from app_content.py (WEEKS and PAGES), so all three week
+    pages share this one layout.
+    """
+    from app_content import PAGES, WEEKS
+    info = WEEKS[week]
+    page_head(f"Week {week}, {info['chapter']} of the report", info["title"])
+    st.html(f'<p class="weekintro">{html.escape(info["intro"])}</p>')
+    page_cards(
+        [(title, PAGES[key]["what"], PAGES[key]["why"], path) for key, title, path in info["pages"]],
+        info["accent"],
+    )
+    st.page_link("app_pages/home.py", label="Back to Home", icon=":material/arrow_back:")

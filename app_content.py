@@ -103,3 +103,67 @@ PAGES = {
         "why": "Caching is our efficiency method: repeated searches skip all the scoring work.",
     },
 }
+
+# ---------------------------------------------------------------------------
+# The three weeks: used by the Home cards and each week's own home page.
+# pages: (key in PAGES, title shown, URL path of the page)
+# ---------------------------------------------------------------------------
+WEEKS = {
+    4: {
+        "title": "Evaluation and fairness",
+        "chapter": "Chapter 2",
+        "accent": "#1B6F74",
+        "url": "week_4",
+        "summary": "How we measure a good ranking, compare two rankers with an online "
+                   "experiment, and check whether elderly patients get fair exposure.",
+        "intro": "Before improving a search engine you need a fair way to say which ranking is "
+                 "better. This week uses the first 24 articles and five real clinical questions. "
+                 "We score rankings with Precision@5 and nDCG@5, compare TF-IDF with BM25 offline "
+                 "and in a simulated online experiment, and measure whether articles about "
+                 "different patient groups get the attention their relevance deserves.",
+        "pages": [
+            ("w4_precision", "Precision@5", "precision_gui"),
+            ("w4_ndcg", "nDCG@5", "ndcg_gui"),
+            ("w4_comparison", "Precision vs nDCG", "comparison_gui"),
+            ("w4_rankers", "Ranker comparison: TF-IDF vs BM25", "w4_ranker_comparison"),
+            ("w4_interleaving", "Online experiment: interleaving", "w4_interleaving"),
+            ("w4_fairness", "Fairness: exposure by patient group", "w4_fairness"),
+        ],
+    },
+    5: {
+        "title": "Crawl and personalise",
+        "chapter": "Chapter 3",
+        "accent": "#2D5C7A",
+        "url": "week_5",
+        "summary": "The crawler collects 54 linked article pages, indexes them, removes "
+                   "duplicates, and ranks them for patients, clinicians or researchers.",
+        "intro": "This week builds the real infrastructure. A crawler starts from one seed page "
+                 "on our test website and follows links until it has all 54 articles. Each "
+                 "abstract is cleaned and indexed, near-duplicates are removed, and the ranking "
+                 "can be personalised: patients, clinicians and researchers see the same "
+                 "articles in an order that suits them.",
+        "pages": [
+            ("w5_search", "Web search and related articles", "web_gui"),
+            ("w5_roles", "Personalisation check by role", "w5_role_evaluation"),
+        ],
+    },
+    6: {
+        "title": "Learn to rank and speed",
+        "chapter": "Chapter 4",
+        "accent": "#3F7F8C",
+        "url": "week_6",
+        "summary": "A model learns ranking from expert judgements, a cache makes repeat "
+                   "searches instant, and medical synonyms close the elderly fairness gap.",
+        "intro": "Instead of setting ranking weights by hand, this week trains a pairwise model "
+                 "on thousands of TREC-COVID expert judgements and tests it on our 54 articles. "
+                 "Two optimisations follow: a result cache so repeated searches cost almost "
+                 "nothing, and query rewriting with medical synonyms, which fixes the elderly "
+                 "fairness issue found in Week 4.",
+        "pages": [
+            ("w6_ltr_app", "Learned ranking vs TF-IDF", "pairwise_gui"),
+            ("w6_ltr_eval", "Learned ranking: results", "w6_ltr_evaluation"),
+            ("w6_rewriting", "Query rewriting check", "w6_query_rewriting"),
+            ("w6_cache", "Cache speed check", "w6_cache"),
+        ],
+    },
+}
